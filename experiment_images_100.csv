@@ -1,0 +1,101 @@
+image_id,file_path,gt_species,common_name,supercategory,ai_prediction,ai_confidence,ai_correct,calibration_type
+2687988,app3/images/2687988.jpg,Melanospiza bicolor,Black-faced Grassquit,Birds,Black-faced Grassquit,0.7598,True,Underconfident
+2689127,app3/images/2689127.jpg,Falco novaeseelandiae,New Zealand Falcon,Birds,New Zealand Falcon,0.8679,True,Underconfident
+2689544,app3/images/2689544.jpg,Circus approximans,Swamp Harrier,Birds,Swamp Harrier,0.9565,True,Underconfident
+2693179,app3/images/2693179.jpg,Circus approximans,Swamp Harrier,Birds,Swamp Harrier,0.2904,True,Underconfident
+2694114,app3/images/2694114.jpg,Fulica atra,Eurasian Coot,Birds,Eurasian Coot,0.1578,True,Underconfident
+2695408,app3/images/2695408.jpg,Persicaria pensylvanica,pinkweed,Plants,pinkweed,0.7213,True,Overconfident
+2695547,app3/images/2695547.jpg,Muscari armeniacum,Garden Grape-hyacinth,Plants,Grape hyacinth,0.4064,False,Overconfident
+2696228,app3/images/2696228.jpg,Persicaria pensylvanica,pinkweed,Plants,pinkweed,0.9241,True,Overconfident
+2696550,app3/images/2696550.jpg,Persicaria pensylvanica,pinkweed,Plants,low smartweed,0.6805,False,Overconfident
+2697299,app3/images/2697299.jpg,Falco novaeseelandiae,New Zealand Falcon,Birds,Swamp Harrier,0.0536,False,Underconfident
+2698256,app3/images/2698256.jpg,Corvus corone,Carrion Crow,Birds,Carrion Crow,0.2791,True,Underconfident
+2700306,app3/images/2700306.jpg,Nabalus trifoliolatus,three-leaved rattlesnakeroot,Plants,tall rattlesnakeroot,0.7232,False,Overconfident
+2700605,app3/images/2700605.jpg,Melanospiza bicolor,Black-faced Grassquit,Birds,Black-faced Grassquit,0.3443,True,Underconfident
+2701434,app3/images/2701434.jpg,Persicaria pensylvanica,pinkweed,Plants,pinkweed,0.9402,True,Overconfident
+2702403,app3/images/2702403.jpg,Carex rostrata,beaked sedge,Plants,beaked sedge,0.8221,True,Overconfident
+2702743,app3/images/2702743.jpg,Nabalus trifoliolatus,three-leaved rattlesnakeroot,Plants,tall rattlesnakeroot,0.2339,False,Overconfident
+2703776,app3/images/2703776.jpg,Carex rostrata,beaked sedge,Plants,yellow-green sedge,0.0925,False,Overconfident
+2703824,app3/images/2703824.jpg,Nabalus trifoliolatus,three-leaved rattlesnakeroot,Plants,white rattlesnakeroot,0.2904,False,Overconfident
+2704977,app3/images/2704977.jpg,Persicaria pensylvanica,pinkweed,Plants,redshank,0.2445,False,Overconfident
+2706247,app3/images/2706247.jpg,Nabalus trifoliolatus,three-leaved rattlesnakeroot,Plants,three-leaved rattlesnakeroot,0.8712,True,Overconfident
+2706432,app3/images/2706432.jpg,Melanospiza bicolor,Black-faced Grassquit,Birds,Black-faced Grassquit,0.2208,True,Underconfident
+2708433,app3/images/2708433.jpg,Falco novaeseelandiae,New Zealand Falcon,Birds,Merlin,0.2436,False,Underconfident
+2708491,app3/images/2708491.jpg,Corvus corone,Carrion Crow,Birds,Common Raven,0.0831,False,Underconfident
+2708499,app3/images/2708499.jpg,Tilia cordata,Little-leaf Linden,Plants,rock elm,0.0937,False,Overconfident
+2709000,app3/images/2709000.jpg,Falco novaeseelandiae,New Zealand Falcon,Birds,New Zealand Kaka,0.0245,False,Underconfident
+2710055,app3/images/2710055.jpg,Corvus corone,Carrion Crow,Birds,Carrion Crow,0.3879,True,Underconfident
+2715510,app3/images/2715510.jpg,Nabalus trifoliolatus,three-leaved rattlesnakeroot,Plants,three-leaved rattlesnakeroot,0.5227,True,Overconfident
+2716145,app3/images/2716145.jpg,Muscari armeniacum,Garden Grape-hyacinth,Plants,Garden Grape-hyacinth,0.8997,True,Overconfident
+2716767,app3/images/2716767.jpg,Muscari armeniacum,Garden Grape-hyacinth,Plants,Garden Grape-hyacinth,0.8789,True,Overconfident
+2718163,app3/images/2718163.jpg,Fulica atra,Eurasian Coot,Birds,American Coot,0.058,False,Underconfident
+2718761,app3/images/2718761.jpg,Tilia cordata,Little-leaf Linden,Plants,basswood,0.7322,False,Overconfident
+2720660,app3/images/2720660.jpg,Carex rostrata,beaked sedge,Plants,beaked sedge,0.8785,False,Overconfident
+2720969,app3/images/2720969.jpg,Tilia cordata,Little-leaf Linden,Plants,basswood,0.5205,False,Overconfident
+2725832,app3/images/2725832.jpg,Fulica atra,Eurasian Coot,Birds,Eurasian Coot,0.8796,True,Underconfident
+2725901,app3/images/2725901.jpg,Nabalus trifoliolatus,three-leaved rattlesnakeroot,Plants,three-leaved rattlesnakeroot,0.9404,True,Overconfident
+2726526,app3/images/2726526.jpg,Nabalus trifoliolatus,three-leaved rattlesnakeroot,Plants,white rattlesnakeroot,0.7111,False,Overconfident
+2727686,app3/images/2727686.jpg,Fulica atra,Eurasian Coot,Birds,Eurasian Coot,0.1103,True,Underconfident
+2728215,app3/images/2728215.jpg,Persicaria pensylvanica,pinkweed,Plants,Fraternal Potter Wasp,0.5407,False,Overconfident
+2728281,app3/images/2728281.jpg,Muscari armeniacum,Garden Grape-hyacinth,Plants,Garden Grape-hyacinth,0.9544,True,Overconfident
+2728675,app3/images/2728675.jpg,Nabalus trifoliolatus,three-leaved rattlesnakeroot,Plants,tall rattlesnakeroot,0.5039,False,Overconfident
+2730732,app3/images/2730732.jpg,Falco novaeseelandiae,New Zealand Falcon,Birds,Townsend's Solitaire,0.2428,False,Underconfident
+2730802,app3/images/2730802.jpg,Corvus corone,Carrion Crow,Birds,Carrion Crow,0.3815,True,Underconfident
+2731115,app3/images/2731115.jpg,Persicaria pensylvanica,pinkweed,Plants,redshank,0.3919,False,Overconfident
+2731382,app3/images/2731382.jpg,Melanospiza bicolor,Black-faced Grassquit,Birds,Black-faced Grassquit,0.7062,True,Underconfident
+2731805,app3/images/2731805.jpg,Circus approximans,Swamp Harrier,Birds,Black Kite,0.1168,False,Underconfident
+2733177,app3/images/2733177.jpg,Fulica atra,Eurasian Coot,Birds,Australian Shelduck,0.0338,False,Underconfident
+2734406,app3/images/2734406.jpg,Melanospiza bicolor,Black-faced Grassquit,Birds,Yellow-faced Grassquit,0.1825,False,Underconfident
+2734637,app3/images/2734637.jpg,Carex rostrata,beaked sedge,Plants,beaked sedge,0.7856,True,Overconfident
+2734731,app3/images/2734731.jpg,Carex rostrata,beaked sedge,Plants,beaked sedge,0.9009,True,Overconfident
+2735247,app3/images/2735247.jpg,Carex rostrata,beaked sedge,Plants,Arrowhead,0.0562,False,Overconfident
+2735798,app3/images/2735798.jpg,Fulica atra,Eurasian Coot,Birds,Eurasian Coot,0.7878,True,Underconfident
+2736127,app3/images/2736127.jpg,Melanospiza bicolor,Black-faced Grassquit,Birds,Palm Tanager,0.3155,False,Underconfident
+2736491,app3/images/2736491.jpg,Falco novaeseelandiae,New Zealand Falcon,Birds,Osprey,0.046,False,Underconfident
+2737469,app3/images/2737469.jpg,Fulica atra,Eurasian Coot,Birds,Red-knobbed Coot,0.3728,False,Underconfident
+2738124,app3/images/2738124.jpg,Tilia cordata,Little-leaf Linden,Plants,basswood,0.3046,False,Overconfident
+2739926,app3/images/2739926.jpg,Melanospiza bicolor,Black-faced Grassquit,Birds,Yellow-faced Grassquit,0.1465,False,Underconfident
+2740186,app3/images/2740186.jpg,Muscari armeniacum,Garden Grape-hyacinth,Plants,common grape hyacinth,0.5403,False,Overconfident
+2741110,app3/images/2741110.jpg,Muscari armeniacum,Garden Grape-hyacinth,Plants,Grape hyacinth,0.3773,False,Overconfident
+2741596,app3/images/2741596.jpg,Falco novaeseelandiae,New Zealand Falcon,Birds,New Zealand Falcon,0.5153,True,Underconfident
+2741800,app3/images/2741800.jpg,Corvus corone,Carrion Crow,Birds,New Zealand Pigeon,0.0953,False,Underconfident
+2741909,app3/images/2741909.jpg,Muscari armeniacum,Garden Grape-hyacinth,Plants,Garden Grape-hyacinth,0.9047,True,Overconfident
+2743281,app3/images/2743281.jpg,Muscari armeniacum,Garden Grape-hyacinth,Plants,Grape hyacinth,0.725,False,Overconfident
+2743570,app3/images/2743570.jpg,Muscari armeniacum,Garden Grape-hyacinth,Plants,common grape hyacinth,0.7851,False,Overconfident
+2744306,app3/images/2744306.jpg,Circus approximans,Swamp Harrier,Birds,Swamp Harrier,0.2105,True,Underconfident
+2744326,app3/images/2744326.jpg,Falco novaeseelandiae,New Zealand Falcon,Birds,New Zealand Falcon,0.7495,True,Underconfident
+2753616,app3/images/2753616.jpg,Tilia cordata,Little-leaf Linden,Plants,Little-leaf Linden,0.901,True,Overconfident
+2753961,app3/images/2753961.jpg,Fulica atra,Eurasian Coot,Birds,Eurasian Coot,0.7128,True,Underconfident
+2754203,app3/images/2754203.jpg,Melanospiza bicolor,Black-faced Grassquit,Birds,Black-faced Grassquit,0.739,True,Underconfident
+2754557,app3/images/2754557.jpg,Carex rostrata,beaked sedge,Plants,beaked sedge,0.8021,False,Overconfident
+2756095,app3/images/2756095.jpg,Corvus corone,Carrion Crow,Birds,Carrion Crow,0.1234,True,Underconfident
+2757836,app3/images/2757836.jpg,Carex rostrata,beaked sedge,Plants,beaked sedge,0.8693,True,Overconfident
+2758619,app3/images/2758619.jpg,Circus approximans,Swamp Harrier,Birds,Griffon Vulture,0.0494,False,Underconfident
+2759642,app3/images/2759642.jpg,Carex rostrata,beaked sedge,Plants,beaked sedge,0.5476,False,Overconfident
+2760068,app3/images/2760068.jpg,Circus approximans,Swamp Harrier,Birds,Northern Harrier,0.0801,False,Underconfident
+2761051,app3/images/2761051.jpg,Tilia cordata,Little-leaf Linden,Plants,Little-leaf Linden,0.9722,True,Overconfident
+2761637,app3/images/2761637.jpg,Tilia cordata,Little-leaf Linden,Plants,basswood,0.7662,False,Overconfident
+2768103,app3/images/2768103.jpg,Circus approximans,Swamp Harrier,Birds,Swamp Harrier,0.554,True,Underconfident
+2768429,app3/images/2768429.jpg,Nabalus trifoliolatus,three-leaved rattlesnakeroot,Plants,three-leaved rattlesnakeroot,0.9487,True,Overconfident
+2768521,app3/images/2768521.jpg,Carex rostrata,beaked sedge,Plants,beaked sedge,0.9434,True,Overconfident
+2769172,app3/images/2769172.jpg,Persicaria pensylvanica,pinkweed,Plants,redshank,0.328,False,Overconfident
+2770280,app3/images/2770280.jpg,Persicaria pensylvanica,pinkweed,Plants,pinkweed,0.9545,True,Overconfident
+2770951,app3/images/2770951.jpg,Tilia cordata,Little-leaf Linden,Plants,Little-leaf Linden,0.9494,True,Overconfident
+2771262,app3/images/2771262.jpg,Falco novaeseelandiae,New Zealand Falcon,Birds,New Zealand Falcon,0.0741,True,Underconfident
+2771491,app3/images/2771491.jpg,Corvus corone,Carrion Crow,Birds,Carrion Crow,0.6788,True,Underconfident
+2772924,app3/images/2772924.jpg,Corvus corone,Carrion Crow,Birds,Carrion Crow,0.1775,True,Underconfident
+2773941,app3/images/2773941.jpg,Circus approximans,Swamp Harrier,Birds,Swamp Harrier,0.0599,True,Underconfident
+2775228,app3/images/2775228.jpg,Nabalus trifoliolatus,three-leaved rattlesnakeroot,Plants,three-leaved rattlesnakeroot,0.9607,True,Overconfident
+2775744,app3/images/2775744.jpg,Persicaria pensylvanica,pinkweed,Plants,pinkweed,0.9147,True,Overconfident
+2775810,app3/images/2775810.jpg,Corvus corone,Carrion Crow,Birds,American Crow,0.3176,False,Underconfident
+2777503,app3/images/2777503.jpg,Melanospiza bicolor,Black-faced Grassquit,Birds,Amethyst Sunbird,0.1117,False,Underconfident
+2780042,app3/images/2780042.jpg,Fulica atra,Eurasian Coot,Birds,Central American Agouti,0.019,False,Underconfident
+2780381,app3/images/2780381.jpg,Fulica atra,Eurasian Coot,Birds,Eurasian Coot,0.948,True,Underconfident
+2781153,app3/images/2781153.jpg,Falco novaeseelandiae,New Zealand Falcon,Birds,New Zealand Falcon,0.4602,True,Underconfident
+2781646,app3/images/2781646.jpg,Tilia cordata,Little-leaf Linden,Plants,Little-leaf Linden,0.8326,True,Overconfident
+2783355,app3/images/2783355.jpg,Muscari armeniacum,Garden Grape-hyacinth,Plants,Garden Grape-hyacinth,0.6561,True,Overconfident
+2783377,app3/images/2783377.jpg,Tilia cordata,Little-leaf Linden,Plants,Little-leaf Linden,0.7721,True,Overconfident
+2784138,app3/images/2784138.jpg,Circus approximans,Swamp Harrier,Birds,Swamp Harrier,0.9421,True,Underconfident
+2784419,app3/images/2784419.jpg,Corvus corone,Carrion Crow,Birds,American Crow,0.1544,False,Underconfident
+2784940,app3/images/2784940.jpg,Circus approximans,Swamp Harrier,Birds,Pale Harrier,0.2962,False,Underconfident
+2785449,app3/images/2785449.jpg,Melanospiza bicolor,Black-faced Grassquit,Birds,Black-faced Grassquit,0.444,True,Underconfident

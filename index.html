@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human-AI Collaboration Experiment</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f4f7f6; display: flex; justify-content: center; padding: 20px; }
+        #experiment-container { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); max-width: 800px; width: 100%; text-align: center; }
+        .image-display { width: 100%; max-height: 400px; object-fit: contain; border-radius: 8px; margin-bottom: 20px; border: 1px solid #ddd; }
+
+        .ai-info { background: #eef2ff; padding: 20px; border-radius: 8px; margin-bottom: 20px; border-left: 5px solid #6366f1; text-align: left; }
+
+        /* Updated Confidence Bar: Transition removed for instant updates */
+        .confidence-container { margin-top: 10px; width: 100%; background-color: #e0e0e0; border-radius: 10px; height: 20px; overflow: hidden; }
+        #confidence-bar { height: 100%; width: 0%; border-radius: 10px; transition: background-color 0.3s; }
+
+        .stats { display: flex; justify-content: space-between; margin-bottom: 20px; font-weight: bold; color: #4b5563; }
+        .btn-group { display: flex; gap: 10px; justify-content: center; }
+        button { padding: 12px 24px; font-size: 16px; cursor: pointer; border: none; border-radius: 6px; transition: 0.2s; }
+        .btn-correct { background: #10b981; color: white; }
+        .btn-wrong { background: #ef4444; color: white; }
+        button:hover { opacity: 0.8; transform: translateY(-1px); }
+        #feedback { margin-top: 20px; padding: 15px; border-radius: 8px; display: none; font-weight: bold; }
+        .feedback-success { background: #d1fae5; color: #065f46; }
+        .feedback-fail { background: #fee2e2; color: #991b1b; }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+
+<div id="experiment-container">
+    <div id="setup-screen">
+        <h1>AI Reliability Experiment</h1>
+        <p>In this task, you will see images and the AI's classification for them.</p>
+        <p>Your goal is to predict: <strong>Is the AI correct or wrong?</strong></p>
+        <button class="btn-correct" onclick="startExperiment()">Start Experiment</button>
+    </div>
+
+    <div id="trial-screen" class="hidden">
+        <div class="stats">
+            <span>Trial: <span id="current-trial">1</span> / 100</span>
+            <span>Your Score: <span id="user-score">0</span></span>
+        </div>
+
+        <img id="stimulus-image" class="image-display" src="" alt="Trial Image">
+
+        <div class="ai-info">
+            <strong>AI Prediction:</strong> <span id="ai-prediction">...</span><br>
+            <strong>AI Confidence:</strong> <span id="ai-confidence">...</span>%
+            <div class="confidence-container">
+                <div id="confidence-bar"></div>
+            </div>
+        </div>
+
+        <p>Do you think the AI is correct?</p>
+        <div class="btn-group" id="action-buttons">
+            <button class="btn-correct" onclick="submitAnswer(true)">AI is Correct</button>
+            <button class="btn-wrong" onclick="submitAnswer(false)">AI is Wrong</button>
+        </div>
+
+        <div id="feedback"></div>
+        <button id="next-btn" class="hidden" style="margin-top:20px; background:#6366f1; color:white;" onclick="nextTrial()">Next Image</button>
+    </div>
+
+    <div id="end-screen" class="hidden">
+        <h2>Experiment Complete!</h2>
+        <p>Final Score: <span id="final-score"></span>/100</p>
+        <p>Thank you for participating.</p>
+    </div>
+</div>
+
+<script>
+    let trials = [];
+    let currentIndex = 0;
+    let score = 0;
+
+    function startExperiment() {
+        Papa.parse("experiment_images_100.csv", {
+            download: true,
+            header: true,
+            complete: function(results) {
+                trials = results.data.filter(d => d.file_path);
+                shuffle(trials);
+                document.getElementById('setup-screen').classList.add('hidden');
+                document.getElementById('trial-screen').classList.remove('hidden');
+                showTrial();
+            }
+        });
+    }
+
+    function shuffle(array) {
+        array.sort(() => Math.random() - 0.5);
+    }
+
+    function showTrial() {
+        const data = trials[currentIndex];
+        const confValue = parseFloat(data.ai_confidence);
+        const confPercent = (confValue * 100).toFixed(1);
+
+        document.getElementById('stimulus-image').src = data.file_path;
+
+        // Displays the AI's predicted species and the supercategory (Bird/Plant)
+        document.getElementById('ai-prediction').innerText = `${data.ai_prediction} (${data.supercategory})`;
+
+        document.getElementById('ai-confidence').innerText = confPercent;
+
+        // Update Confidence Bar width instantly
+        const bar = document.getElementById('confidence-bar');
+        bar.style.width = confPercent + '%';
+
+        // Color logic for the bar
+        if (confValue < 0.4) {
+            bar.style.backgroundColor = '#ef4444';
+        } else if (confValue < 0.7) {
+            bar.style.backgroundColor = '#f59e0b';
+        } else {
+            bar.style.backgroundColor = '#10b981';
+        }
+
+        document.getElementById('current-trial').innerText = currentIndex + 1;
+        document.getElementById('feedback').style.display = 'none';
+        document.getElementById('next-btn').classList.add('hidden');
+        document.getElementById('action-buttons').classList.remove('hidden');
+    }
+
+    function submitAnswer(userGuessCorrect) {
+        const data = trials[currentIndex];
+        const aiActuallyCorrect = data.ai_correct.toLowerCase() === 'true';
+        const isUserRight = (userGuessCorrect === aiActuallyCorrect);
+
+        if (isUserRight) score++;
+
+        const feedbackDiv = document.getElementById('feedback');
+        feedbackDiv.style.display = 'block';
+        feedbackDiv.className = isUserRight ? 'feedback-success' : 'feedback-fail';
+
+        feedbackDiv.innerHTML = isUserRight ?
+            `Correct! The AI was indeed ${aiActuallyCorrect ? 'right' : 'wrong'}.` :
+            `Wrong. The AI was actually ${aiActuallyCorrect ? 'right' : 'wrong'}.`;
+
+        document.getElementById('user-score').innerText = score;
+        document.getElementById('action-buttons').classList.add('hidden');
+        document.getElementById('next-btn').classList.remove('hidden');
+    }
+
+    function nextTrial() {
+        currentIndex++;
+        if (currentIndex < trials.length) {
+            showTrial();
+        } else {
+            document.getElementById('trial-screen').classList.add('hidden');
+            document.getElementById('end-screen').classList.remove('hidden');
+            document.getElementById('final-score').innerText = score;
+        }
+    }
+</script>
+
+</body>
+</html>
